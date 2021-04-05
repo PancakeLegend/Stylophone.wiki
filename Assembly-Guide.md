@@ -74,7 +74,8 @@ Continue through all the resistors until you've fully populated the board with t
 ## Capacitors:
 
 C1 is a ceramic capacitor which looks like a brown blob. Insert it in the same way you did for the resistors.
-C2 is an electrolytic aluminium capacitor. **It is important that this component is inserted the right way around.** One of its legs will be longer with the other one - this is the anode (+). Make sure that you insert the capacitor in the correct orientation.
+
+C2 is an aluminium electrolytic capacitor. **It is important that this component is inserted the right way around.** One of its legs will be longer with the other one - this is the anode (+). Make sure that you insert the capacitor in the correct orientation.
 
 |    |    | 
 | -- | -- | 
