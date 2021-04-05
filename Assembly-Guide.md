@@ -28,7 +28,7 @@ Soldering iron
 - Goggles
 - Exhaust fan
 
-A workbench or something to protect your table.
+A workbench or something to protect your table (a wooden chopping block is fine).
 
 Multimeter
 
