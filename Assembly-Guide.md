@@ -1,4 +1,4 @@
-Let's assume you've got a bag full of parts in front of you and want to turn it into something fun. You've found your way to this page, now let's guide you through the assembly process.
+So you've got a bag full of parts in front of you and want to turn it into something fun? It's a good thing you've found your way to this page. Let's guide you through the assembly process.
 
 First, there are some things you'll need.
 
