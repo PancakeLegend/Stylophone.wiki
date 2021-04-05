@@ -68,7 +68,7 @@ Once you determine the value, check where it goes using the [table below](https:
 |R12|	C|	**750Ω**|
 |R13|	|	**10k**|
 
-Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit board. While the stylophone might still work if you get the resistors in the wrong order, you won't be able to play Funkytown because the notes will be all wrong. Just stay focused and you'll be fine.
+Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit board. While the stylophone might still work if you get some of the resistors in the wrong order, you won't be able to play Funkytown because the notes will be wrong. Just stay focused and you'll be fine.
 
 [Photo]
 
