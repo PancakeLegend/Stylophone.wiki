@@ -6,7 +6,7 @@ First, there are some things you'll need.
 
 If you haven't soldered before, don't worry. While we assume you have, there's no reason why this can't be your first soldering project. 
 
-If you need a basic soldering tutorial, the internet is your friend. There's nothing tricky here, so any basic through-hole soldering tutorial will have you covered. [Here's one.](https://www.youtube.com/watch?v=DJH7VLGJ4fs)
+If you need a basic soldering tutorial, the internet is your friend. There's nothing tricky here, so any basic through-hole soldering tutorial will have you covered. [Here's a good one.](https://www.youtube.com/watch?v=DJH7VLGJ4fs)
 
 ## Required tools:
 
