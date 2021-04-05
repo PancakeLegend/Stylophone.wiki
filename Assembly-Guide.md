@@ -1,3 +1,15 @@
+Let's assume you've got a bag full of parts in front of you and want to turn it into something fun. You've found your way to this page, now let's guide you through the assembly process.
+
+First, there are some things you'll need.
+
+## Required tools:
+
+Soldering iron and something to protect your table.
+
+A Multimeter
+
+
+
 ## In the kit:
 
 Circuit board
