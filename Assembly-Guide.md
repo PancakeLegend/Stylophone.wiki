@@ -10,7 +10,7 @@ If you need a basic soldering tutorial, the internet is your friend. There's not
 
 ## In the kit:
 
-Circuit board
+Stylophone v1-1 circuit board
 
 13 Resitors, 2 Capacitors, 7555 Timer
 
