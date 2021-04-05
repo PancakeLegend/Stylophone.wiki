@@ -12,8 +12,9 @@ If you need a basic soldering tutorial, the internet is your friend. There's not
 
 Soldering iron
 - Solder
+- Sponge
 - Goggles
-- Brass sponge
+- Exhaust fan
 
 A workbench or something to protect your table.
 
