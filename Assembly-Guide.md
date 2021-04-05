@@ -47,6 +47,8 @@ Place the two ends of your probes on the leads of a resistor to check its value.
 
 Once you determine the value, check where it goes using the [table below](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide#resistor-values), bend the legs of the resistor and insert it into the PCB.
 
+Note that the resistors 1-12 are ordered from Right to Left on the circuit board. While the stylophone might still work if you get the resistors in the wrong order, you won't be able to play Funkytown because the notes will be all wrong.
+
 Flip the board over and bend the legs out slightly to keep the component in place.
 
 Continue through all the resistors until you've fully populated the board with the resistors.
