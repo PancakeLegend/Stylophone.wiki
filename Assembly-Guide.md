@@ -4,7 +4,9 @@ First, there are some things you'll need.
 
 ## Required tools:
 
-Soldering iron and something to protect your table.
+Soldering iron
+
+A workbench or something to protect your table.
 
 A Multimeter
 
