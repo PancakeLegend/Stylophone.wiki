@@ -133,5 +133,5 @@ Put the jumper wire back onto the header pin.
 
 Turn it on.
 
-Take me to Funkytown 🎵 
+Do the thing.
  
