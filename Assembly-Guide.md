@@ -1,5 +1,10 @@
 ## Component Values:
 
+[]()  | 
+------|------
+Row 1 | row 2
+
+
 ### IC:
 
 |    |            | 
