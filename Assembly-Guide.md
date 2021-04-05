@@ -35,7 +35,7 @@ Speaker, Switch, CR2032 Battery holder
 90° Header pin, Jumper wire
 
 
-#Let's get started:
+# Let's get started:
 
 We'll begin with the resistors. First, we need to identify the value of the resistors so we know where they go. To do this, we'll use a multimeter.
 
