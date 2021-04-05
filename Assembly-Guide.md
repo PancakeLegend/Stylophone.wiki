@@ -39,7 +39,7 @@ Speaker, Switch, CR2032 Battery holder
 
 ## Resistors:
 
-We'll begin with the resistors. First, we need to identify the value of the resistors so we know where they go. To do this, we'll use a multimeter.
+We'll begin with the resistors. Before we can insert them, first we need to identify the value of the resistors so we know where they go. To do this, we'll use a multimeter.
 
 Set your multimeter to the resistance mode. Resistance is measured in Ohms and is represented using the Ω symbol (Greek Omega). Rotate the selector of the multimeter to the Ω symbol and you're set.
 
