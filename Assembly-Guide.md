@@ -43,7 +43,7 @@ Set your multimeter to the resistance mode. Resistance is measured in Ohms and i
 
 Place the two ends of your probes on the leads of a resistor to check its value.
 
-Once you determine the value, check where it goes using the table below and insert it into the PCB.
+Once you determine the value, check where it goes using the [table below](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide#resistor-values) and insert it into the PCB.
 
 Flip the board over and bend the legs out slightly to keep the component in place.
 
