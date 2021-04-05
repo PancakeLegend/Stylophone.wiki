@@ -18,7 +18,7 @@ Soldering iron
 
 A workbench or something to protect your table.
 
-A Multimeter
+Multimeter
 
 Wire cutters
 
