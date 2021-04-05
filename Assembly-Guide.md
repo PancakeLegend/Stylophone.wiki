@@ -8,9 +8,9 @@
 
 ### IC:
 
-|           |    | 
-| --------  | -- | 
-| Some data | Some more data      | 
+|    |            | 
+| -- | ---------- | 
+| U1 | 7555 Timer | 
 
 U1	7555 Timer
 
