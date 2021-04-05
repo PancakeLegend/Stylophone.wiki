@@ -88,7 +88,7 @@ Solder all the resistors in place then cut the legs off with the wire cutters.
 
 This one can be a bit tricky to keep straight. Insert the pin into the jumper wire first so it sits level with the PCB when you solder it. If it's not quite straight, you can remelt the solder and give it a nudge. Careful, it can get hot.
 
-Remove the jumper wire so it doesn't get in the way.
+Remove the jumper wire after the header is soldered in place so it doesn't get in the way.
 
 ## 7555 Timer
 
