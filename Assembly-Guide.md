@@ -123,7 +123,7 @@ Make sure the + on the bottom of the speaker aligns with the + on the board. You
 
 It doesn't matter which way round it goes. Solder one pin, make sure it's nice and straight, then solder the other two.
 
-## Nearly there.
+## Nearly there:
 
 Insert a CR2030 under the battery holder. The flat side should be up.
 
