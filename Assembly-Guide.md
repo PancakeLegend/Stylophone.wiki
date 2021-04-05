@@ -82,6 +82,10 @@ Continue through all the resistors until you've fully populated the board with t
 
 Solder all the resistors in place then cut the legs off with the wire cutters.
 
+## Stylus Header:
+
+This one can be a bit tricky to keep straight. Insert the pin into the jumper wire first so it sits level with the PCB when you solder it. If it's not quite straight, you can remelt the solder and give it a nudge. Careful, it can get hot.
+
 ## 7555 Timer
 
 When inserting the IC into the PCB, make sure that the notch on the top of the IC is oriented correctly with the notch in the footprint. 
@@ -94,13 +98,13 @@ Pro Tip: For a component like this, it's good practice to solder one pin, then m
 
 ## Battery Holder:
 
-To keep things easy, the components are being inserted in an order that makes it easiest to keep them in place while soldering. It's time for the battery holder. Align it using the footprint as a reference, and solder from the back. Make sure it's fully inserted by re-melting the solder quickly whilst pressing on it.
+To keep things easy, the components are being inserted in an order that makes it easiest to keep them in place while soldering. It's time for the battery holder. Align it using the footprint as a reference, then flip the PCB over and solder from the back. Make sure it's fully inserted by re-melting the solder quickly whilst pressing on it.
 
 ## Capacitors:
 
-C1 is a ceramic capacitor which looks like a brown blob. Insert it in the same way you did for the resistors.
+C1 is a ceramic capacitor that looks like a brown blob. Insert it in the same way you did for the resistors.
 
-C2 is an aluminium electrolytic capacitor. **It is important that this component is inserted the right way around.** One of its legs will be longer with the other one - this is the anode (+). Make sure that you insert the capacitor in the correct orientation.
+C2 is an aluminium electrolytic capacitor. **It is important that this component is inserted the right way around.** One of its legs will be longer than the other one - this is the anode (+). Make sure that you insert the capacitor in the correct orientation.
 
 [Photo]
 
@@ -111,4 +115,11 @@ C2 is an aluminium electrolytic capacitor. **It is important that this component
 
 ## Speaker:
 
-Just make sure the + on the bottom of the speaker aligns with the + on the board. You got this.
+Make sure the + on the bottom of the speaker aligns with the + on the board. You got this.
+
+## Switch:
+
+It doesn't matter which way round it goes. Solder one pin, make sure it's nice and straight, then solder the other two.
+
+
+ 
