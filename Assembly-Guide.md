@@ -25,7 +25,7 @@ Speaker, Switch, CR2032 Battery holder
 Soldering iron
 - Solder
 - Wet sponge / brass wool
-- Goggles
+- Safety glasses
 - Exhaust fan
 
 A workbench or something to protect your table (a wooden chopping block is fine).
