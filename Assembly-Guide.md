@@ -86,6 +86,8 @@ Solder all the resistors in place then cut the legs off with the wire cutters.
 
 This one can be a bit tricky to keep straight. Insert the pin into the jumper wire first so it sits level with the PCB when you solder it. If it's not quite straight, you can remelt the solder and give it a nudge. Careful, it can get hot.
 
+Remove the jumper wire so it doesn't get in the way.
+
 ## 7555 Timer
 
 When inserting the IC into the PCB, make sure that the notch on the top of the IC is oriented correctly with the notch in the footprint. 
@@ -121,5 +123,13 @@ Make sure the + on the bottom of the speaker aligns with the + on the board. You
 
 It doesn't matter which way round it goes. Solder one pin, make sure it's nice and straight, then solder the other two.
 
+## Nearly there.
 
+Insert a CR2030 under the battery holder. The flat side should be up.
+
+Put the jumper wire back onto the header pin.
+
+Turn it on.
+
+Take me to Funkytown 🎵 
  
