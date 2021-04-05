@@ -8,6 +8,18 @@ If you haven't soldered before, don't worry. While we assume you have, there's n
 
 If you need a basic soldering tutorial, the internet is your friend. There's nothing tricky here, so any basic through-hole soldering tutorial will have you covered. [Here's a good one.](https://www.youtube.com/watch?v=DJH7VLGJ4fs)
 
+## In the kit:
+
+Circuit board
+
+13 Resitors, 2 Capacitors, 7555 Timer
+
+Speaker, Switch, CR2032 Battery holder 
+
+90° Header pin, Jumper wire
+
+[Photo]
+
 ## Required tools:
 
 Soldering iron
@@ -21,20 +33,6 @@ A workbench or something to protect your table.
 Multimeter
 
 Wire cutters
-
-
-
-## In the kit:
-
-Circuit board
-
-13 Resitors, 2 Capacitors, 7555 Timer
-
-Speaker, Switch, CR2032 Battery holder 
-
-90° Header pin, Jumper wire
-
-[Photo]
 
 # Let's get started:
 
