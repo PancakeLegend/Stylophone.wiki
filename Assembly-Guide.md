@@ -125,7 +125,7 @@ It doesn't matter which way round it goes. Solder one pin, make sure it's nice a
 
 ## Nearly there:
 
-Insert a CR2030 under the battery holder. The flat side should be up.
+Insert a CR2030 under the battery holder. The flat side should be up. This usually fits quite tightly.
 
 Put the jumper wire back onto the header pin.
 
