@@ -34,6 +34,7 @@ Speaker, Switch, CR2032 Battery holder
 
 90° Header pin, Jumper wire
 
+[Photo]
 
 # Let's get started:
 
@@ -43,13 +44,21 @@ We'll begin with the resistors. Before we can insert them, first we need to iden
 
 Set your multimeter to the resistance mode. Resistance is measured in Ohms and is represented using the Ω symbol (Greek Omega). Rotate the selector of the multimeter to the Ω symbol and you're set.
 
+[Photo]
+
 Place the two ends of your probes on the leads of a resistor to check its value.
+
+[Photo]
 
 Once you determine the value, check where it goes using the [table below](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide#resistor-values), bend the legs of the resistor and insert it into the PCB.
 
 Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit board. While the stylophone might still work if you get the resistors in the wrong order, you won't be able to play Funkytown because the notes will be all wrong. Just stay focused and you'll be fine.
 
+[Photo]
+
 Flip the board over and bend the legs out slightly to keep the component in place.
+
+[Photo]
 
 Continue through all the resistors until you've fully populated the board with the resistors.
 
@@ -71,7 +80,23 @@ Continue through all the resistors until you've fully populated the board with t
 |R12|	C|	**750Ω**|
 |R13|	|	**10k**|
 
+## Soldering time:
 
+Solder all the resistors in place then cut the legs off with the wire cutters.
+
+## 7555 Timer
+
+When inserting the IC into the PCB, make sure that the notch on the top of the IC is oriented correctly.    
+
+[Photo]
+
+With the IC inserted and oriented correctly, flip the PCB over and solder all 8 pins.
+
+Pro Tip: For a component like this, it's good practice to solder one pin, then make sure the component is properly seated by pushing on the component while re-melting the solder. Then you can solder the rest of the pins.
+
+## Battery Holder:
+
+To keep things easy, the components are being inserted in an order that makes it easiest to keep them in place while soldering. It's time for the battery holder. Align it using the footprint as a reference, and solder from the back. Make sure it's fully inserted by re-melting the solder quickly whilst pressing on it.
 
 ## Capacitors:
 
@@ -79,8 +104,13 @@ C1 is a ceramic capacitor which looks like a brown blob. Insert it in the same w
 
 C2 is an aluminium electrolytic capacitor. **It is important that this component is inserted the right way around.** One of its legs will be longer with the other one - this is the anode (+). Make sure that you insert the capacitor in the correct orientation.
 
+[Photo]
+
 |    |    | 
 | -- | -- | 
 | C1 | **100 nF**     | 
 | C2 | **10v 100uF**  | 
 
+## Speaker:
+
+Just make sure the + on the bottom of the speaker aligns with the + on the board. You got this.
