@@ -11,10 +11,15 @@ If you need a basic soldering tutorial, the internet is your friend. There's not
 ## Required tools:
 
 Soldering iron
+- Solder
+- Goggles
+- Brass sponge
 
 A workbench or something to protect your table.
 
 A Multimeter
+
+Wire cutters
 
 
 
