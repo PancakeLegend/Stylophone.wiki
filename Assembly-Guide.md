@@ -34,16 +34,22 @@ Speaker, Switch, CR2032 Battery holder
 
 90° Header pin, Jumper wire
 
-## Component Values:
 
-### Capacitors:
+#Let's get started:
 
-|    |    | 
-| -- | -- | 
-| C1 | **100 nF**     | 
-| C2 | **10v 100uF**  | 
+We'll begin with the resistors. First, we need to identify the value of the resistors so we know where they go. To do this, we'll use a multimeter.
 
-### Resistors:	
+Set your multimeter to the resistance mode. Resistance is measured in Ohms and is represented using the Ω symbol (Greek Omega). Rotate the selector of the multimeter to the Ω symbol and you're set.
+
+Place the two ends of your probes on the leads of a resistor to check its value.
+
+Once you determine the value, check where it goes using the table below and insert it into the PCB.
+
+Flip the board over and bend the legs out slightly to keep the component in place.
+
+Continue through all the resistors until you've fully populated the board with the resistors.
+
+### Resistor values:	
 
 |    |    |    |
 | -- | -- | -- | 
@@ -60,3 +66,18 @@ Speaker, Switch, CR2032 Battery holder
 |R11|	C#|	**750Ω**|
 |R12|	C|	**750Ω**|
 |R13|	|	**10k**|
+
+
+
+
+
+
+
+
+### Capacitors:
+
+|    |    | 
+| -- | -- | 
+| C1 | **100 nF**     | 
+| C2 | **10v 100uF**  | 
+
