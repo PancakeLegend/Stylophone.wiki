@@ -7,6 +7,11 @@
 ## Component Values:
 
 ### IC:
+
+|           |    | 
+| --------  | -- | 
+| Some data | Some more data      | 
+
 U1	7555 Timer
 
 ### Capacitors:
@@ -14,7 +19,7 @@ C1	100 nF
 C2	10v 100uF 
 
 ### Resistors:	
-R1 |	B |	**2.5k**
+|R1 |	B |	**2.5k**|
 
 R2	A#	**470Ω**
 
