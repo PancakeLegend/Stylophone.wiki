@@ -2,6 +2,12 @@ Let's assume you've got a bag full of parts in front of you and want to turn it 
 
 First, there are some things you'll need.
 
+## Assumed knowledge:
+
+If you haven't soldered before, don't worry. While we assume you have, there's no reason why this can't be your first soldering project. 
+
+If you need a basic soldering tutorial, the internet is your friend. There's nothing tricky here, so any basic tutorial will have you covered.
+
 ## Required tools:
 
 Soldering iron
