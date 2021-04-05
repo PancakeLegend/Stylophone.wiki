@@ -106,7 +106,7 @@ To keep things easy, the components are being inserted in an order that makes it
 
 ## Capacitors:
 
-C1 is a ceramic capacitor that looks like a brown blob. Insert it in the same way you did for the resistors.
+C1 is a ceramic capacitor that looks like a brown blob. Insert it and bend the legs out slightly the same way you did for the resistors.
 
 C2 is an aluminium electrolytic capacitor. **It is important that this component is inserted the right way around.** One of its legs will be longer than the other one - this is the anode (+). Make sure that you insert the capacitor in the correct orientation.
 
