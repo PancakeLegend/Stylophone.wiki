@@ -1,8 +1,11 @@
 ## In the kit:
 
 Circuit board
+
 13 Resitors, 2 Capacitors, 7555 Timer
+
 Speaker, Switch, CR2032 Battery holder 
+
 90° Header pin, Jumper wire
 
 ## Component Values:
