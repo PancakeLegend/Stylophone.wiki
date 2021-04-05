@@ -86,7 +86,7 @@ Solder all the resistors in place then cut the legs off with the wire cutters.
 
 ## 7555 Timer
 
-When inserting the IC into the PCB, make sure that the notch on the top of the IC is oriented correctly.    
+When inserting the IC into the PCB, make sure that the notch on the top of the IC is oriented correctly with the notch in the footprint. 
 
 [Photo]
 
