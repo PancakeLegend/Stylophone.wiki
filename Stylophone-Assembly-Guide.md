@@ -48,7 +48,7 @@ Place the two ends of your probes on the leads of a resistor to check its value.
 
 [Photo]
 
-Once you determine the value, check where it goes using the [table below](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide#resistor-values), bend the legs of the resistor and insert it into the PCB.
+Once you determine the value, check where it goes using the [table below](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide#resistor-values), bend the legs of the resistor and insert it into the right location.
 
 [Photo]
 
