@@ -10,7 +10,7 @@ There's nothing tricky here, so any basic through-hole soldering tutorial will h
 
 ## In the kit:
 
-Stylophone v1-1 circuit board
+Stylophone v1-1 circuit board (PCB)
 
 13 Resitors, 2 Capacitors, 7555 Timer
 
@@ -92,7 +92,7 @@ Remove the jumper wire after the header is soldered in place so it doesn't get i
 
 ## 7555 Timer
 
-When inserting the IC into the PCB, make sure that the notch on the top of the IC is oriented correctly with the notch in the footprint. 
+When inserting the IC into the PCB, make sure that the notch on the top of the IC is oriented correctly with the notch in the footprint on the circuit board. 
 
 [Photo]
 
