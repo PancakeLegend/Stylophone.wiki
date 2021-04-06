@@ -102,7 +102,7 @@ Pro Tip: For a component like this, it's good practice to solder one pin, then m
 
 ## Battery Holder:
 
-To keep things easy, the components are being inserted in an order that makes it easiest to keep them in place while soldering. It's time for the battery holder. Align it using the footprint as a reference, then flip the PCB over and solder from the back. Make sure it's fully inserted by re-melting the solder quickly whilst pressing on it.
+Align the battery holder using the footprint on the PCB as a reference, then flip the PCB over and solder from the back. Make sure it's fully inserted by re-melting the solder quickly whilst pressing on it. 
 
 ## Capacitors:
 
