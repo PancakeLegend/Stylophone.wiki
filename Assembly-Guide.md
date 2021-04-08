@@ -84,7 +84,7 @@ Solder one resistor at a time. Once you've soldered both legs of a resistor, cut
 
 ## Stylus Header:
 
-This one can be a bit tricky to keep straight. Insert the pin into the jumper wire first so it sits level with the PCB when you solder it. If it's not quite straight, you can remelt the solder and give it a nudge. Careful, it can get hot.
+This one can be a bit tricky to keep straight. Insert the pin into the jumper wire so it sits level with the PCB when you solder it. If it's not quite straight, you can remelt the solder and give it a nudge. Careful, it can get hot.
 
 Remove the jumper wire after the header is soldered in place so it doesn't get in the way.
 
