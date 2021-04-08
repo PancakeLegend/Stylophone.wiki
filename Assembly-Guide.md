@@ -119,6 +119,8 @@ C2 is an aluminium electrolytic capacitor. **It is important that this component
 
 Make sure the + on the bottom of the speaker aligns with the + on the board. You got this.
 
+![Speaker](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Speaker.jpg)
+
 ## Switch:
 
 It doesn't matter which way round it goes. Solder one pin, make sure it's nice and straight, then solder the other two.
