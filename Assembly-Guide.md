@@ -115,6 +115,8 @@ C2 is an aluminium electrolytic capacitor. **It is important that this component
 | C1 | **100 nF**     | 
 | C2 | **10v 100uF**  | 
 
+Solder the capacitors in place then cut the legs with the wire cutters.
+
 ## Speaker:
 
 Make sure the + on the bottom of the speaker aligns with the + on the board. You got this.
