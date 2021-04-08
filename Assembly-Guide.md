@@ -60,7 +60,7 @@ After inserting each resistor, flip the board over and bend the legs out slightl
 
 |    |    |    |
 | -- | -- | -- | 
-|R1| 	B| 	**2.5k**|
+|R1| 	B| 	**2.5kΩ**|
 |R2|	A#|	**470Ω**|
 |R3|	A|	**470Ω**|
 |R4|	G#|	**470Ω**|
@@ -72,7 +72,7 @@ After inserting each resistor, flip the board over and bend the legs out slightl
 |R10|	D|	**750Ω**|
 |R11|	C#|	**750Ω**|
 |R12|	C|	**750Ω**|
-|R13|	|	**10k**|
+|R13|	|	**10kΩ**|
 
 Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit board. While the stylophone might still work if you get some of the resistors in the wrong order, you won't be able to play any tunes you know because the notes will be wrong. Stay focused, you'll be fine.
 
