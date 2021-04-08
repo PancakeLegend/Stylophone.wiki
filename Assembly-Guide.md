@@ -32,7 +32,7 @@ A workbench or something to protect your table (a wooden chopping block is fine)
 
 Multimeter
 
-Wire cutters
+Side cutters
 
 ![Tools](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Tools.jpg)
 
@@ -72,15 +72,9 @@ Now you know the value of the resistor, check where it goes using the [table bel
 
 ![Insert Resistor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-Insert.jpg)
 
-After inserting each resistor, flip the board over and bend the legs out slightly to keep the component in place.
+After inserting each resistor, flip the board over and bend the legs out slightly to keep the component in place. Solder the resistor in place then cut the legs off with the side cutters.
 
 Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit board. While the stylophone might still work if you get some of the resistors in the wrong order, you won't be able to play any tunes you know because the notes will be wrong. Stay focused, you'll be fine.
-
-Continue through all the resistors until you've inserted all of them into the board.
-
-## Soldering time!
-
-Solder one resistor at a time. Once you've soldered both legs of a resistor, cut off its legs with the wire cutters so they don't get in the way.
 
 ## Stylus Header:
 
@@ -115,7 +109,7 @@ C2 is an aluminium electrolytic capacitor. **It is important that this component
 | C1 | **100 nF**     | 
 | C2 | **10v 100uF**  | 
 
-Solder the capacitors in place then cut the legs with the wire cutters.
+Solder the capacitors in place then cut the legs with the side cutters.
 
 ## Speaker:
 
