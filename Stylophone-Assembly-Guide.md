@@ -18,7 +18,7 @@ Speaker, Switch, CR2032 Battery holder
 
 90° Header pin, Jumper wire
 
-[Photo]
+![Kit Contents](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Kit.jpg)
 
 ## Required tools:
 
