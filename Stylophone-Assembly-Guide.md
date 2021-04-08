@@ -12,9 +12,11 @@ There's nothing tricky here, so any basic through-hole soldering tutorial will h
 
 Stylophone v1-1 circuit board (PCB)
 
-13 Resitors, 2 Capacitors, 7555 Timer
+CR2032 Battery holder
 
-Speaker, Switch, CR2032 Battery holder 
+7555 Timer, Speaker, Switch
+
+13 Resitors, 2 Capacitors
 
 90° Header pin, Jumper wire
 
