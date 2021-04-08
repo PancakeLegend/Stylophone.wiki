@@ -42,7 +42,7 @@ We'll begin with the resistors. Before we can insert them, first we need to iden
 
 Set your multimeter to the resistance mode. Resistance is measured in Ohms and is represented using the Ω symbol (Greek Omega). Rotate the selector of the multimeter to the Ω symbol and you're set.
 
-[Photo]
+![Multimeter](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Multimeter.jpg)
 
 Place the two ends of your probes on the leads of a resistor to check its value.
 
