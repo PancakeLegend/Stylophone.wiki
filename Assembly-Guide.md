@@ -36,6 +36,8 @@ Multimeter
 
 Wire cutters
 
+![Tools](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Tools.jpg)
+
 # Let's get started!
 
 ## Resistors:
