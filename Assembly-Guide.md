@@ -48,7 +48,7 @@ Set your multimeter to the resistance mode. Resistance is measured in Ohms and i
 
 Place the two ends of your probes on the leads of a resistor to check its value.
 
-[Photo]
+![470Ω Resistor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-470%CE%A9.jpg)
 
 Once you determine the value, check where it goes using the [table below](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide#resistor-values), bend the legs of the resistor and insert it into the right location.
 
