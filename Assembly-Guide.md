@@ -50,11 +50,7 @@ Place the two ends of your probes on the leads of a resistor to check its value.
 
 ![470Ω Resistor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-470%CE%A9.jpg)
 
-Once you determine the value, check where it goes using the [table below](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide#resistor-values), bend the legs of the resistor and insert it into the right location.
-
-[Photo]
-
-After inserting each resistor, flip the board over and bend the legs out slightly to keep the component in place.
+Now you know the value of the resistor, check where it goes using the [table below](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide#resistor-values). Bend the legs of the resistor and insert it into the right location.
 
 ### Resistor values:	
 
@@ -74,11 +70,11 @@ After inserting each resistor, flip the board over and bend the legs out slightl
 |R12|	C|	**750Ω**|
 |R13|	|	**10kΩ**|
 
+![Insert Resistor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-Insert.jpg)
+
+After inserting each resistor, flip the board over and bend the legs out slightly to keep the component in place.
+
 Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit board. While the stylophone might still work if you get some of the resistors in the wrong order, you won't be able to play any tunes you know because the notes will be wrong. Stay focused, you'll be fine.
-
-
-
-[Photo]
 
 Continue through all the resistors until you've fully populated the board with the resistors.
 
