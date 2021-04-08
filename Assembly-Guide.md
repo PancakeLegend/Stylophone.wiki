@@ -78,7 +78,7 @@ Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit
 
 Continue through all the resistors until you've populated all of them on the board.
 
-## Soldering time:
+## Soldering time!
 
 Solder all the resistors in place then cut the legs off with the wire cutters.
 
