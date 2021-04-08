@@ -90,7 +90,7 @@ When inserting the IC into the PCB, make sure that the notch on the top of the I
 
 With the IC inserted and oriented correctly, flip the PCB over and solder all 8 pins.
 
-Pro Tip: For a component like this, it's good practice to solder one pin, then make sure the component is properly seated by pushing on the component while re-melting the solder. Then you can solder the rest of the pins.
+Pro Tip: For a component like this, it's good practice to solder one pin, then make sure the component is properly seated by pushing on the component while re-melting the solder. You can then solder the rest of the pins.
 
 ## Battery Holder:
 
