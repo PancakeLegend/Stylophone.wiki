@@ -123,7 +123,7 @@ Make sure the + on the bottom of the speaker aligns with the + on the board. You
 
 ## Switch:
 
-It doesn't matter which way round it goes. Solder one pin, make sure it's nice and straight, then solder the other two.
+It doesn't matter which way round the switch goes. Solder one pin, make sure it's straight, then solder the other two.
 
 ## Nearly there:
 
