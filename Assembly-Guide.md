@@ -1,6 +1,4 @@
-So you've got a bag full of parts in front of you and want to turn it into something fun? It looks like you're in the right place! Let's guide you through the assembly process. Please read the entire guide before beginning assembly.
-
-First, there are some things you'll need.
+So you've got a bag full of parts in front of you and want to turn it into something fun? It looks like you're in the right place! Let's guide you through the assembly process, but first, please read the entire guide before starting.
 
 ## Assumed knowledge:
 
