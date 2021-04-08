@@ -76,7 +76,7 @@ After inserting each resistor, flip the board over and bend the legs out slightl
 
 Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit board. While the stylophone might still work if you get some of the resistors in the wrong order, you won't be able to play any tunes you know because the notes will be wrong. Stay focused, you'll be fine.
 
-Continue through all the resistors until you've fully populated the board with the resistors.
+Continue through all the resistors until you've populated all of them on the board.
 
 ## Soldering time:
 
