@@ -82,7 +82,7 @@ Continue through all the resistors until you've populated all of them on the boa
 
 ## Soldering time!
 
-Solder one resistor at a time. Once you've soldered both legs of the resistor, cut off the legs with the wire cutters so they don't get in the way.
+Solder one resistor at a time. Once you've soldered both legs of a resistor, cut off its legs with the wire cutters so they don't get in the way.
 
 ## Stylus Header:
 
