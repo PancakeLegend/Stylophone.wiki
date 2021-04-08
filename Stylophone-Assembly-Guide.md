@@ -16,7 +16,7 @@ CR2032 Battery holder
 
 7555 Timer, Speaker, Switch
 
-13 Resitors, 2 Capacitors
+2 Capacitors, 13 Resitors
 
 90° Header pin, Jumper wire
 
