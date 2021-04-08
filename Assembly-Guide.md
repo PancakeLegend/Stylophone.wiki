@@ -90,7 +90,7 @@ This one can be a bit tricky to keep straight. Insert the pin into the jumper wi
 
 Remove the jumper wire after the header is soldered in place so it doesn't get in the way.
 
-## 7555 Timer
+## 7555 Timer:
 
 When inserting the IC into the PCB, make sure that the notch on the top of the IC is oriented correctly with the notch in the footprint on the circuit board. 
 
