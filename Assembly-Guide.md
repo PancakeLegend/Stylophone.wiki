@@ -72,7 +72,7 @@ Now you know the value of the resistor, check where it goes using the [table bel
 
 ![Insert Resistor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-Insert.jpg)
 
-After inserting each resistor, flip the board over and bend the legs out slightly to prevent the component from moving. Solder the resistor in place then cut the legs off with the side cutters.
+After inserting each resistor, flip the board over and solder it in place, then cut the legs off with the side cutters.
 
 ![Resistor Soldered](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-Solder.jpg)
 
