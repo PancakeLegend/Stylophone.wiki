@@ -74,6 +74,8 @@ Now you know the value of the resistor, check where it goes using the [table bel
 
 After inserting each resistor, flip the board over and bend the legs out slightly to prevent the component from moving. Solder the resistor in place then cut the legs off with the side cutters.
 
+![Resistor Soldered](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-Solder.jpg)
+
 Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit board. While the stylophone might still work if you get some of the resistors in the wrong order, you won't be able to play any tunes you know because the notes will be wrong. Stay focused, you'll be fine.
 
 ## Stylus Header:
