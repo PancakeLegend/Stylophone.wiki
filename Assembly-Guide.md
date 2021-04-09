@@ -90,7 +90,7 @@ Remove the jumper wire after the header is soldered in place so it doesn't get i
 
 When inserting the IC into the PCB, make sure that the notch on the top of the IC is oriented correctly with the notch in the footprint on the circuit board. 
 
-[Photo]
+![7555 Timer Notch](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/7555-Notch-Annotate.jpg)
 
 With the IC inserted and oriented correctly, flip the PCB over and solder all 8 pins.
 
