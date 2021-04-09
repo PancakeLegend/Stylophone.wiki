@@ -78,7 +78,9 @@ Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit
 
 ## Stylus Header:
 
-This one can be a bit tricky to keep straight. Insert the pin into the jumper wire so it sits level with the PCB when you solder it. If it's not quite straight, you can remelt the solder and give it a nudge. Careful, it can get hot.
+This one can be a bit tricky to keep straight. Insert the pin into the jumper wire so it sits level with the PCB when you solder it. You can use some tape to hold the wire in position for soldering.
+
+![Stylus Header](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Stylus-Header.jpg)
 
 Remove the jumper wire after the header is soldered in place so it doesn't get in the way.
 
