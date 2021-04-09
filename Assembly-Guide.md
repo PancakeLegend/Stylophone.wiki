@@ -133,6 +133,8 @@ Make sure the + on the plastic case and on [the bottom](https://raw.githubuserco
 
 It doesn't matter which way round the switch goes. Solder one pin, make sure it's straight, then solder the other two.
 
+![Switch](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Switch.jpg)
+
 ## Nearly there:
 
 Insert a CR2032 battery (not included) under the battery holder. The flat side should be up. This usually fits quite tightly.
