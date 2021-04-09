@@ -123,7 +123,7 @@ Solder the capacitors in place then cut the legs with the side cutters.
 
 Make sure the + on the plastic case and on the bottom of the speaker aligns with the + on the board. You got this.
 
-![Speaker](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Speaker.jpg)
+![Speaker](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Speaker-Case.jpg)
 
 ## Switch:
 
