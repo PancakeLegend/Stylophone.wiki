@@ -108,7 +108,7 @@ C1 is a ceramic capacitor that looks like a brown blob. Insert it and bend the l
 
 C2 is an aluminium electrolytic capacitor. **It is important that this component is inserted the right way around.** One of its legs will be longer than the other one - this is the anode (+). Make sure that you insert the capacitor in the correct orientation.
 
-![Electrolytic Capacitor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Capacitor.jpg)
+![Electrolytic Capacitor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Capacitor-Annotate.jpg)
 
 |    |    | 
 | -- | -- | 
