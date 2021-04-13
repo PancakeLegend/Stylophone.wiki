@@ -114,7 +114,7 @@ Align the battery holder using the footprint on the PCB as a reference, then fli
 
 ## Capacitors:
 
-C1 is a ceramic capacitor that looks like a brown blob. Insert it and bend the legs out slightly to hold it in place when soldering.
+C1 is a ceramic capacitor that looks like a brown blob. This capacitor doesn't have a polarity. Insert it and bend the legs out slightly to hold it in place when soldering.
 
 ![C1 Capacitor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Capacitor-C1.jpg)
 
