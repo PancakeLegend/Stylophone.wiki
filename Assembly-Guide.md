@@ -88,6 +88,8 @@ Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit
 
 This one can be a bit tricky to keep straight. To make things easier, insert the pin into the jumper wire so it sits level with the PCB when you solder it. You can use some tape to hold the wire in position for soldering.
 
+[Photo - Header pin with arrow pointed to jumper connector]
+
 ![Stylus Header](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Stylus-Header.jpg)
 
 Remove the jumper wire after the header is soldered in place so it doesn't get in the way.
