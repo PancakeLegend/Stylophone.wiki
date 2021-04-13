@@ -118,7 +118,7 @@ C1 is a ceramic capacitor that looks like a brown blob. This capacitor doesn't h
 
 ![C1 Capacitor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Capacitor-C1.jpg)
 
-C2 is an aluminium electrolytic capacitor. **It is important that this component is inserted the right way around.** One of its legs will be longer than the other one, this is the anode (+). Make sure that you insert the capacitor in the correct orientation.
+C2 is an aluminium electrolytic capacitor. This capacitor does have a polarity. **It is important that this component is inserted the right way around.** One of its legs will be longer than the other one, this is the anode (+). Make sure that you insert the capacitor in the correct orientation.
 
 ![Electrolytic Capacitor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Capacitor-Annotate.jpg)
 
