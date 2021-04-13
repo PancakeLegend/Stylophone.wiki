@@ -76,7 +76,9 @@ Note that the values may not be exactly the values in the chart, they'll probabl
 
 ![Insert Resistor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-Insert.jpg)
 
-After inserting each resistor, flip the board over and solder it in place, then cut the legs off with the side cutters.
+After inserting each resistor, flip the board over and bend the legs out slightly to keep it in place.
+
+You can insert all the resistors first, then solder them all at once. Alternatively, you can solder in one resistor at a time while you go. In either case, it will be easiest if you cut off the legs with the side cutter after you solder each resistor so they don't get in the way.
 
 ![Resistor Soldered](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-Solder.jpg)
 
