@@ -54,7 +54,7 @@ Place the two ends of your probes on the leads of a resistor to check its value.
 
 Now you know the value of the resistor, check where it goes using the [table below](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide#resistor-values). Bend the legs of the resistor and insert it into the right location.
 
-Note that the values may not be exactly the values in the chart. They'll probably be off by about 1% - this is normal.
+Note that the values may not be exactly the values in the chart, they'll probably be off by about 1% - this is normal. These slight differences aren't enough to impact how well it works.
 
 ### Resistor values:	
 
