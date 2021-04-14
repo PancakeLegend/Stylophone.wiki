@@ -90,7 +90,7 @@ This one can be a bit tricky to keep straight. To make things easier, insert the
 
 ![Insert Header into Jumper Wire](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Stylus-Header-01.jpg)
 
-![Stylus Header](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Stylus-Header.jpg)
+![Stylus Header](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Stylus-Header-02.jpg)
 
 Remove the jumper wire after the header is soldered in place so it doesn't get in the way.
 
