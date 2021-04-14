@@ -12,7 +12,7 @@ There's nothing tricky here, so any basic through-hole soldering tutorial will h
 
 Stylophone v1-1 circuit board (PCB)
 
-CR2032 Battery holder
+CR2032 Battery holder (CR2032 Battery not included)
 
 7555 Timer, Speaker, Switch
 
