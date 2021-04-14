@@ -110,7 +110,7 @@ Pro Tip: For a component like this, it's good practice to solder one pin, then m
 
 Before installing the holder, put some solder on the battery contact pad. You don't need much - the thinner the better.
 
-https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Battery-Contact.jpg
+![Battery Contact](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Battery-Contact.jpg)
 
 Align the battery holder using the footprint on the PCB as a reference, then flip the PCB over and solder from the back. If it's not fully inserted, re-melt the solder quickly while pressing on it.
 
