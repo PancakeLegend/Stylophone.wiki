@@ -96,6 +96,8 @@ Remove the jumper wire after the header is soldered in place so it doesn't get i
 
 ## 7555 Timer:
 
+Note: The pins of the IC can get a little bent in transit, inspect and carefully straighten them if necessary.
+
 When inserting the IC into the PCB, make sure that the notch on the top of the IC is oriented correctly with the notch in the footprint on the circuit board. 
 
 ![7555 Timer Notch](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/7555-Notch-Annotate.jpg)
