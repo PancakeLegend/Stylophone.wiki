@@ -4,7 +4,7 @@ So you've got a bag full of parts in front of you and want to turn it into somet
 
 ## Assumed knowledge:
 
-If you haven't soldered before, don't worry. While it would be helpful if you have soldered before, there's no reason why this can't be a great first soldering project. 
+If you haven't soldered before, don't worry. While it would be helpful if you have some experience, there's no reason why this can't be a great first soldering project. 
 
 There's nothing tricky here, so any basic through-hole soldering tutorial will have you covered. [Here's a good one.](https://www.youtube.com/watch?v=DJH7VLGJ4fs)
 
