@@ -80,6 +80,8 @@ After inserting each resistor, flip the board over and bend the legs out slightl
 
 You can insert all the resistors first, then solder them all at once. Alternatively, you can solder in one resistor at a time while you go. In either case, it will be easiest if you cut off the legs with the side cutter after you solder each resistor so they don't get in the way.
 
+Make sure to wear protective glasses when cutting the legs of components. They can fly off unexpectedly!
+
 ![Resistor Soldered](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-Solder.jpg)
 
 Note that the resistors R1-R12 are ordered from **Right to Left** on the circuit board. While the stylophone might still work if you get some of the resistors in the wrong order, you won't be able to play any tunes you know because the notes will be wrong. Stay focused, you'll be fine.
