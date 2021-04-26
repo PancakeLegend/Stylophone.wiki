@@ -8,6 +8,10 @@ If you haven't soldered before, don't worry. While it would be helpful if you ha
 
 There's nothing tricky here, so any basic through-hole soldering tutorial will have you covered. [Here's a good one.](https://www.youtube.com/watch?v=DJH7VLGJ4fs)
 
+## Safety:
+
+Make sure to wear protective glasses when soldering and cutting the legs of components. They can fly off unexpectedly!
+
 ## In the kit:
 
 Stylophone v1-1 circuit board (PCB)
@@ -79,8 +83,6 @@ Note that the values may not be exactly the values in the chart, they'll probabl
 After inserting each resistor, flip the board over and bend the legs out slightly to keep it in place.
 
 You can insert all the resistors first, then solder them all at once. Alternatively, you can solder in one resistor at a time while you go. In either case, it will be easiest if you cut off the legs with the side cutter after you solder each resistor so they don't get in the way.
-
-Make sure to wear protective glasses when cutting the legs of components. They can fly off unexpectedly!
 
 ![Resistor Soldered](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-Solder.jpg)
 
