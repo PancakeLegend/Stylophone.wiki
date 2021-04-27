@@ -163,5 +163,7 @@ Put the jumper wire back onto the header pin.
 
 Turn it on.
 
-Do the thing.
+Tap the keyboard pads with the end of the jumper wire.
+
+Have fun!
  
