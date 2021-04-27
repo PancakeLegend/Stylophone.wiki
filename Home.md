@@ -1,6 +1,6 @@
 [Stylophone Assembly Guide](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide-v1.1)
 
-## How it works
+# How it works
 
 Version 1-1 of the stylophone is an astable oscillator circuit which ustilises a 555 timer. The circuit contains a small capacitor which, each time it discharges, flips the state of the output to create a square wave at an audible frequency. This signal is sent to the speaker. By increasing the amount of resistance in the ciruict, the capacitor charges more slowly, thus lowering the pitch of the tone.
 
