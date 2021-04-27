@@ -48,7 +48,7 @@ Side cutters
 
 # Let's get started!
 
-The order of assembly is designed so for ease of soldering. The components closes to the board are easiest to assemble when the board can sit flat on the table when upside down. With that in mind, let's start with the resistors.
+The order of assembly is designed so for ease of soldering. The components closest to the board are easiest to assemble when the board can sit flat on the table when upside down. With that in mind, let's start with the resistors.
 
 ## Resistors
 
