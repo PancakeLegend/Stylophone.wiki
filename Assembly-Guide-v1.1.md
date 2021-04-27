@@ -1,5 +1,7 @@
 So you've got a bag full of parts in front of you and want to turn it into something fun? It looks like you're in the right place! Let's guide you through the assembly process. Please read the entire guide before starting.
 
+### Assembly time: 30-45 minutes
+
 ![Stylophone](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Stylophone.jpg)
 
 ## Assumed knowledge
