@@ -1,4 +1,4 @@
-[Stylophone Assembly Guide](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide-v1.1)
+[Stylophone Assembly Guide v1.1](https://github.com/PancakeLegend/Stylophone/wiki/Assembly-Guide-v1.1)
 
 # How it works
 
