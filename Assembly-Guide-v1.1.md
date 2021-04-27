@@ -48,6 +48,8 @@ Side cutters
 
 # Let's get started!
 
+The order of assembly is designed so for ease of soldering. The components closes to the board are easiest to assemble when the board can sit flat on the table when upside down. With that in mind, let's start with the resistors.
+
 ## Resistors
 
 We'll begin with the resistors. Before we can insert them, first we need to identify the value of the resistors so we know where to put them. To do this, we'll use a multimeter.
