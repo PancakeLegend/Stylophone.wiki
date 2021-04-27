@@ -12,7 +12,7 @@ There's nothing tricky here, so any basic through-hole soldering tutorial will h
 
 ## Safety
 
-Wear protective glasses when soldering and cutting the legs of components. They can fly off unexpectedly!
+Wear protective glasses when soldering and cutting the legs of components. The legs can fly off unexpectedly when you snip them!
 
 Button batteries can be very harmful if swallowed. Keep this device (and its battery) safe from small children and animals.
 
