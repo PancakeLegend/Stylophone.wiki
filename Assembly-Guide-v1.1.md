@@ -58,7 +58,7 @@ Set your multimeter to the resistance mode. Resistance is measured in Ohms and i
 
 ![Multimeter](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Multimeter.jpg)
 
-Place the two ends of your probes on the leads of a resistor to check its value. Resistors don't have polarity (+ and -), so the direction they go doesn't matter. This remains true when you insert them into the board.
+Place the two ends of your probes on the leads of a resistor to check its value. Resistors don't have polarity (+ and -), so the direction they go doesn't matter. This remains true when you insert the resistors into the board.
 
 ![470Ω Resistor](https://github.com/PancakeLegend/Stylophone/blob/main/Wiki%20Resources/Resistor-470%CE%A9.jpg)
 
